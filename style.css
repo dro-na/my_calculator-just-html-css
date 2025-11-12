@@ -1,0 +1,72 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.calculator {
+    margin-top: 2em;
+    margin-left: 2em;
+    background-color: gray;
+    height: auto;
+    width: 500px;
+    border-radius: 10px;
+    
+}
+
+form {
+    border: 2px solid black;
+    border-radius: 10px;
+
+}
+
+#display {
+    width: 97%;
+    border: 2px solid black;
+    border-radius: 10px;
+    font-size: 4em;
+    display: block;
+    margin: 0.1em auto;
+    text-align: left;
+    padding: .5em 0;
+}
+
+.btn {
+    margin: .5em;
+    display: flex;
+    justify-content: space-between;
+}
+
+#red {
+    padding: .6em;
+    width: 49%;
+    background-color: rgba(236, 26, 26, 0.956);
+    color: black;
+    font-size: 2em;
+    border-radius: 10px;
+}
+
+#blue {
+    padding: .6em;
+    width: 49%;
+    background-color: rgb(198, 38, 198);
+    color: black;
+    font-size: 2em;
+    border-radius: 10px;
+}
+
+.keys {
+    padding: .5em;
+    width: 100%;
+}
+
+.keys input {
+    padding: 1em 0;
+    width: 24.3%;
+    text-align: center;
+    font-size: 2em;
+    border-radius: 10px;
+    cursor: default;
+    
+
+}
